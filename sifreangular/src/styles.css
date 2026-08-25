@@ -1,0 +1,16 @@
+/* src/styles.css dosyasına ekleyin */
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    /* Yatayda ortalar */
+    align-items: center;
+    /* Dikeyde ortalar */
+    background-color: #f4f5f7;
+}

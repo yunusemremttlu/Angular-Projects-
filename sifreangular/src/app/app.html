@@ -1,0 +1,27 @@
+<div class="ana_kisim">
+  <h1>Şifre Oluşturucu</h1>
+  <div>
+    <label>Şifre uzunluğu</label>
+    <input type="text" (change)="modifyLength($event.target.value)">
+  </div>
+  <div>
+    <label>Alfabeyi kullan</label>
+    <input (change)="modifyLetters()" type="checkbox">
+  </div>
+  <div>
+    <label>Sayilari kullan</label>
+    <input (change)="modifyNumbers()" type="checkbox">
+  </div>
+  <div>
+    <label>Sembolleri kullan</label>
+    <input (change)="modifySymbols()" type="checkbox">
+  </div>
+  <div>
+    <button [disabled]="!(length && (includeLetters||includeNumbers||includeSymbols))" (click)="buttonClick()">Oluştur
+    </button>
+    <div class="sifre" *ngIf="password">
+      <label>Şifreniz</label>
+      <input [value]="password">
+    </div>
+    <p>Şifreniz {{password}}</p>
+  </div>
