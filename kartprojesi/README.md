@@ -55,4 +55,4 @@ ng e2e
 ##Resources 
 UDEMY
 --------------------
-Can Boz-Complete Practical Angular Training
+Can Boz-Baştan Sona Uygulamalı Angular Eğitimi
