@@ -1,0 +1,8 @@
+/* Her bir kartın genişliğini 350px yapar ve sağlarına 20px boşluk koyar */
+.card {
+
+    width: 350px;
+    margin-right: 20px;
+    border-radius: 8px;
+    /* Hafif oval köşeler */
+}

@@ -1,0 +1,15 @@
+/* Ana kapsayıcıyı esnek hale getirip ortalar ve minimum yüksekliği ayarlar */
+.main {
+    display: flex;
+    justify-content: center;
+    /* Yatayda ortalar */
+    align-items: center;
+    /* Kartların üst kısımlarını hizalar */
+    min-height: 700px;
+    /* Minimum yükseklik */
+    width: 100%;
+
+
+    /* Ekran kenarlarından taşmayı önlemek için boşluk */
+
+}
